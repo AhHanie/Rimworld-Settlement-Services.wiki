@@ -1,0 +1,55 @@
+# Available Services
+
+Settlement Services lets caravans purchase the following services from eligible settlements. Availability can depend on the settlement's specialties and installed expansions or mods.
+
+## Medical
+
+- **Urgent stabilization**: Stops immediate death risk for colonists. It makes the patient safe to travel, but does not cure the underlying injury.
+- **Urgent veterinary stabilization**: The animal equivalent of urgent stabilization.
+- **Extended treatment**: A five-day treatment plan that cures ordinary injuries and curable diseases, while tending conditions that can only be managed. Long-term rehabilitation also cures addictions.
+- **Extended veterinary treatment**: Extended care for animals, including optional rehabilitation.
+- **Surgery**: Installs compatible prosthetics and bionics. The settlement or caravan must provide the required medicine and implant.
+- **Veterinary surgery**: Installs compatible prosthetics and bionics on animals. Requires a settlement with animal-handling expertise.
+
+## Education
+
+- **Skill lesson**: Focused tutoring in a chosen skill. Choose brief, standard, or intensive lessons; passions still affect learning normally.
+- **Apprenticeship**: A longer-term placement with local tradespeople that grants skill experience over several days. More affordable than a Skill lesson, but requires the pawn to spend significantly more time away.
+- **Research seminar**: Sends a pawn to assist local researchers, advancing an available research project and granting Intellectual experience. Requires a university specialty.
+- **Animal training**: Teaches an animal any currently valid trainable behaviour. Requires an animal center.
+
+## Crafting
+
+- **Crafting commission**: Order an item from local crafters. Choose the item, whether you or the settlement provides materials, and the crafter tier. Return later to collect the finished commission.
+- **Construction contract**: Commission minifiable buildings from the settlement. Choose what to build, whether you or the settlement provides materials, and the constructor tier. Return later to collect the finished buildings, ready to install.
+
+## Hospitality
+
+- **Lodging**: Book one night, three nights, or a full week of food, rest, and comfort for pawns. Longer stays provide stronger mood benefits.
+- **Optional packages**: Depending on the settlement, add recreation, spa treatment, tavern time, private time, recreational substances, or a Royalty meditation retreat.
+
+## Logistics
+
+- **Temporary hiring**: Inspect a settlement's available contractors and hire one or more on a short, standard, or long fixed-term contract. They can join your caravan instantly, or travel to your home base at ordinary caravan speed and work there until the contract ends. Requires a labor market specialty.
+
+## Biotech
+
+- **Mech repair**: Repairs caravan mechs, heals injuries, and restores missing body parts.
+- **Mech recharge**: Fully recharges a caravan mech's energy cell.
+- **Gene extraction**: Draws a genepack copy of a colonist's, prisoner's, or slave's genes. The donor's non-archite genes regrow over time, and extracting again before they finish can kill them.
+
+## Ideology
+
+- **Ideology conversion**: Leave a pawn with the settlement's believers; they return having adopted that settlement's ideoligion.
+- **Biosculpter treatment**: Bioregeneration or age reversal in a settlement's biosculpter pod.
+
+## Compatibility
+
+- **Dubs Bad Hygiene:** Restroom and hygiene needs will be refilled when using the lodging services.
+- **RimPacts:** Settlement services respect embargoes and civil wars, while RimPacts market conditions adjust service prices. Completed services can also build trust with eligible factions.
+- **Cybranian - Rim Education:** Adds an education course in the education category. Requires a settlement with a university specialty.
+- **Progression: Education:** Adds a proficiency certification service that promotes a pawn by one weapon, vehicle, or speech proficiency tier. Requires a settlement with a university specialty.
+- **Life Lessons:** Adds a proficiency training service that fully teaches a pawn one Life Lessons proficiency they already qualify to learn, with price and duration scaling to the proficiency's own difficulty. Requires a settlement with a university specialty.
+- **Vanilla Vehicles Expanded:** Adds fuel top-up, repair, and upgrade services for VVE's vehicles.
+- **Chargeable Bionics:** Adds a bionic recharge service that fully restores a caravan member's chargeable bionics and implants.
+- **VRE Androids:** Adds android repairs, neutroamine top up, and android parts installation services.
