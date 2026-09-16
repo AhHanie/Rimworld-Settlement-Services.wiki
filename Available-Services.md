@@ -1,5 +1,3 @@
-# Available Services
-
 Settlement Services lets caravans purchase the following services from eligible settlements. Availability can depend on the settlement's specialties and installed expansions or mods.
 
 ## Medical
