@@ -9,7 +9,7 @@ Each eligible settlement receives one to three specialties. Most have one, some 
 - **Animal Center** - Unlocks animal training and reduces animal-service duration by 10%. It is also required for veterinary surgery. Contractors have an increased chance to be skilled in animal handling.
 - **Resort** - Unlocks premium hospitality packages such as spa visits and tavern nights. Contractors have an increased chance to be skilled in social work.
 - **Labor Market** - Unlocks temporary hiring, giving the settlement a pool of independent contractors willing to take short-term work elsewhere.
-- **Mechanitor Enclave** [Biotech] - Unlocks mech repair and mech recharge at Spacer-level settlements.
+- **Mechanitor Enclave** [Biotech] - Unlocks mech repair, mech recharge, and mechanoid hiring at Spacer-level settlements. Hired mechanoids join your caravan and are bonded to one of your mechanitors.
 - **Genetics Lab** [Biotech] - Unlocks gene extraction at Spacer-level settlements, improves medical-service quality by 15%, and maintains larger, faster-restocking medicine reserves.
 - **Ideological Center** [Ideology] - Unlocks ideology conversion for factions with an ideoligion.
 - **Vehicle Garage** [Vehicle Framework] - Unlocks vehicle upgrades, and reduces vehicle fuel top-up and repair prices by 10% and their duration by 5%.

@@ -34,6 +34,7 @@ Settlement Services lets caravans purchase the following services from eligible 
 
 - **Mech repair**: Repairs caravan mechs, heals injuries, and restores missing body parts.
 - **Mech recharge**: Fully recharges a caravan mech's energy cell.
+- **Mechanoid hiring**: Purchase a mechanoid from a settlement's mechanitor enclave. It joins your caravan and is bonded to one of your mechanitors.
 - **Gene extraction**: Draws a genepack copy of a colonist's, prisoner's, or slave's genes. The donor's non-archite genes regrow over time, and extracting again before they finish can kill them.
 
 ## Ideology
