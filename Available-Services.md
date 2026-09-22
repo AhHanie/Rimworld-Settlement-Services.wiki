@@ -52,3 +52,4 @@ Settlement Services lets caravans purchase the following services from eligible 
 - **Vanilla Vehicles Expanded:** Adds fuel top-up, repair, and upgrade services for VVE's vehicles.
 - **Chargeable Bionics:** Adds a bionic recharge service that fully restores a caravan member's chargeable bionics and implants.
 - **VRE Androids:** Adds android repairs, neutroamine top up, and android parts installation services.
+- **Empire Refactored:** Visit and use Settlement Services at an Empire settlement the same way you would any other faction settlement. New requests are blocked while the settlement is under attack; a job already underway continues normally, and a job that was paid for but hadn't started yet is refunded in full.
