@@ -16,6 +16,10 @@ Settlement Services lets caravans purchase the following services from eligible 
 - **Research seminar**: Sends a pawn to assist local researchers, advancing an available research project and granting Intellectual experience. Requires a university specialty.
 - **Animal training**: Teaches an animal any currently valid trainable behaviour. Requires an animal center.
 
+## Commerce
+
+- **Local market**: Buy available drinks, meat, produce, and other food from the settlement's own stock. Choose quantities, pay for your cart, and the goods are loaded into your caravan immediately. Requires a caravan at the settlement.
+
 ## Crafting
 
 - **Crafting commission**: Order an item from local crafters. Choose the item, whether you or the settlement provides materials, and the crafter tier. Return later to collect the finished commission.
