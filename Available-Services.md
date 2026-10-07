@@ -30,6 +30,7 @@ Settlement Services lets caravans purchase the following services from eligible 
 
 - **Lodging**: Book one night, three nights, or a full week of food, rest, and comfort for pawns. Longer stays provide stronger mood benefits.
 - **Optional packages**: Depending on the settlement, add recreation, spa treatment, tavern time, private time, recreational substances, or a Royalty meditation retreat.
+- **Ask around for rumors**: Leave a colonist with the locals for a day to pick up gossip. When they return, you receive one new, available random quest, announced with a rumor-themed letter. Each settlement can offer a rumor once every five days; the fee is refunded if no quest can be found.
 
 ## Logistics
 
