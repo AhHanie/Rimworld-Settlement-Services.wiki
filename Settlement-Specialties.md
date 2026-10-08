@@ -10,7 +10,7 @@ These settings are global across saves and only apply when a settlement's specia
 - **University** - Unlocks research seminars and improves education quality by 10%. Contractors have an increased chance to be skilled in intellectual work.
 - **Industrial Hub** - Reduces crafting and technical-service prices by 10%, expands industrial stock, and raises the settlement's general crafting-tech ceiling by one level. Contractors have an increased chance to be skilled in construction or crafting.
 - **Weaponsmith** - Improves crafting quality by 10%, reduces crafting prices by 5%, and raises the weapon-commission tech ceiling by one level.
-- **Animal Center** - Unlocks animal training and reduces animal-service duration by 10%. It is also required for veterinary surgery. Contractors have an increased chance to be skilled in animal handling.
+- **Animal Center** - Unlocks animal training and the animal vendor, and reduces animal-service duration by 10%. It is also required for veterinary surgery. Contractors have an increased chance to be skilled in animal handling.
 - **Resort** - Unlocks premium hospitality packages such as spa visits and tavern nights. Contractors have an increased chance to be skilled in social work.
 - **Labor Market** - Unlocks temporary hiring, giving the settlement a pool of independent contractors willing to take short-term work elsewhere.
 - **Mechanitor Enclave** [Biotech] - Unlocks mech repair, mech recharge, and mechanoid hiring at Spacer-level settlements. Hired mechanoids join your caravan and are bonded to one of your mechanitors.
