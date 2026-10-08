@@ -1,6 +1,10 @@
 # Settlement Specialties
 
-Each eligible settlement receives one to three specialties. Most have one, some have two, and a few have three. Specialties unlock services and can improve their quality, speed, price, available stock, or crafting technology ceiling.
+Each eligible settlement receives one to three specialties by default. By default, 65% of settlements start with one, 30% with two, and 5% with three. Specialties unlock services and can improve their quality, speed, price, available stock, or crafting technology ceiling.
+
+In the mod settings, under **Settlement specialties**, you can change the chance of starting with one or two specialties (the chance of three is whatever remains, so the three always add up to 100%) and add or remove a fixed number of specialties after that roll (-3 to +10). A settlement can never receive more specialties than it is eligible for, and with zero specialties, services that depend on a specialty are unavailable there.
+
+These settings are global across saves and only apply when a settlement's specialties are first generated, or when its owner changes. Settlements that already have specialties keep them.
 
 - **Medical Center** - Improves medical-service quality by 15% and reduces their duration by 15%. Maintains larger, faster-restocking medicine and prosthetic reserves. Contractors have an increased chance to be skilled in medical work.
 - **University** - Unlocks research seminars and improves education quality by 10%. Contractors have an increased chance to be skilled in intellectual work.
