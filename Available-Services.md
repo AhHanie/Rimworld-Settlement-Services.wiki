@@ -19,7 +19,7 @@ Settlement Services lets caravans purchase the following services from eligible 
 ## Commerce
 
 - **Local market**: Buy available drinks, meat, produce, and other food from the settlement's own stock. Choose quantities, pay for your cart, and the goods are loaded into your caravan immediately. Requires a caravan at the settlement.
-- **Mercer**: A materials merchant. Buy wood or planks, stone blocks, steel, cloth, and whichever leathers and furs the settlement currently has from the settlement's own stock (with Medieval Overhaul: iron ingots, linen, and clay blocks too). Choose quantities, pay for your cart, and the goods are loaded into your caravan immediately. Requires a caravan at the settlement.
+- **Mercer**: A materials merchant. Buy wood or planks, stone blocks, steel, cloth, and whichever leathers and furs the settlement currently has from the settlement's own stock (with Medieval Overhaul: iron ingots, linen, clay blocks, and, when its cloth chain option is on, raw flax too). Choose quantities, pay for your cart, and the goods are loaded into your caravan immediately. Requires a caravan at the settlement.
 - **Animal vendor**: Buy one or more of the live animals an animal center currently has for sale, with a preview of each animal before you choose. Each animal costs 1.4 times its market value, and the animals join your caravan as soon as you pay. The center's stock is separate from its regular trader and restocks every ten days; animals nobody buys are replaced with a fresh selection. Requires a caravan at the settlement and an animal center specialty.
 
 ## Crafting
