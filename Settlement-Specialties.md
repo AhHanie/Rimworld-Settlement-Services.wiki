@@ -16,5 +16,5 @@ These settings are global across saves and only apply when a settlement's specia
 - **Mechanitor Enclave** [Biotech] - Unlocks mech repair, mech recharge, and mechanoid hiring at Spacer-level settlements. Hired mechanoids join your caravan and are bonded to one of your mechanitors.
 - **Genetics Lab** [Biotech] - Unlocks gene extraction at Spacer-level settlements, improves medical-service quality by 15%, and maintains larger, faster-restocking medicine reserves.
 - **Ideological Center** [Ideology] - Unlocks ideology conversion for factions with an ideoligion.
-- **Vehicle Garage** [Vehicle Framework] - Unlocks vehicle upgrades, and reduces vehicle fuel top-up and repair prices by 10% and their duration by 5%.
+- **Vehicle Garage** [Vehicle Framework] - Unlocks vehicle upgrades and the vehicle shop, and reduces vehicle fuel top-up and repair prices by 10% and their duration by 5%.
 - **Androids Service Center** [VRE Androids] - Unlocks androids services.
