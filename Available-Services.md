@@ -44,6 +44,7 @@ Settlement Services lets caravans purchase the following services from eligible 
 - **Mech recharge**: Fully recharges a caravan mech's energy cell.
 - **Mechanoid hiring**: Purchase a mechanoid from a settlement's mechanitor enclave. It joins your caravan and is bonded to one of your mechanitors.
 - **Gene extraction**: Draws a genepack copy of a colonist's, prisoner's, or slave's genes. The donor's non-archite genes regrow over time, and extracting again before they finish can kill them.
+- **Deathrest**: Leaves a pawn with an active deathrest gene in a basic chamber for one four-day cycle at an Industrial or higher settlement. The pawn gains 80% of the deathrest need (capped at full), and deathrest exhaustion and interrupted-deathrest sickness are cleared. It grants no building bonuses and is not a guaranteed full refill. Pawns already deathresting, with a full need, or kept alive by deathrest cannot use it.
 
 ## Ideology
 
