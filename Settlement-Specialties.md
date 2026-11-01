@@ -13,8 +13,9 @@ These settings are global across saves and only apply when a settlement's specia
 - **Animal Center** - Unlocks animal training and the animal vendor, and reduces animal-service duration by 10%. It is also required for veterinary surgery. Contractors have an increased chance to be skilled in animal handling.
 - **Resort** - Unlocks premium hospitality packages such as spa visits and tavern nights. Contractors have an increased chance to be skilled in social work.
 - **Labor Market** - Unlocks temporary hiring, giving the settlement a pool of independent contractors willing to take short-term work elsewhere.
-- **Mechanitor Enclave** [Biotech] - Unlocks mech repair, mech recharge, and mechanoid hiring at Spacer-level settlements. Hired mechanoids join your caravan and are bonded to one of your mechanitors.
-- **Genetics Lab** [Biotech] - Unlocks gene extraction at Spacer-level settlements, improves medical-service quality by 15%, and maintains larger, faster-restocking medicine reserves.
+- **Correction Facility** - Unlocks prisoner rehabilitation and, with Ideology, slave integration. Available to Medieval and higher factions, and less common than most other specialties.
+- **Mechanitor Enclave** [Biotech] - Unlocks mech repair, mech recharge, and mechanoid hiring at Spacer-level settlements, plus subcore softscan and ripscan. Hired mechanoids join your caravan and are bonded to one of your mechanitors.
+- **Genetics Lab** [Biotech] - Unlocks gene extraction and the growth vat services at Spacer-level settlements, improves medical-service quality by 15%, and maintains larger, faster-restocking medicine reserves.
 - **Ideological Center** [Ideology] - Unlocks ideology conversion for factions with an ideoligion.
 - **Vehicle Garage** [Vehicle Framework] - Unlocks vehicle upgrades and the vehicle shop, and reduces vehicle fuel top-up and repair prices by 10% and their duration by 5%.
 - **Androids Service Center** [VRE Androids] - Unlocks androids services.
