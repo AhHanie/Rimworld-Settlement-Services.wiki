@@ -8,6 +8,7 @@ Settlement Services lets caravans purchase the following services from eligible 
 - **Extended veterinary treatment**: Extended care for animals, including optional rehabilitation.
 - **Surgery**: Installs compatible prosthetics and bionics. The settlement or caravan must provide the required medicine and implant.
 - **Veterinary surgery**: Installs compatible prosthetics and bionics on animals. Requires a settlement with animal-handling expertise.
+- **Prisoner bionic harvesting**: Remove one or more installed bionic or archotech replacement parts from a caravan prisoner. The fee starts at 150 silver plus 10% of the recovered parts' combined market value, before discounts. A fatal removal returns the corpse with the recovered parts.
 
 ## Education
 
