@@ -40,7 +40,6 @@ Settlement Services lets caravans purchase the following services from eligible 
 
 - **Prisoner rehabilitation**: Leave a prisoner with the correction staff for four days; they return as a free colonist of your faction, guaranteed. The fee starts at 800 silver. Requires a correction facility specialty and is done in person.
 - **Slave integration** [Ideology]: The same program for one of your slaves, taking three days, with a fee starting at 650 silver. The slave returns as a free colonist.
-- **Cancelling and refunds**: Cancelling before the program finishes leaves the pawn a prisoner or slave. If the program cannot finish, the pawn is returned unchanged and you are refunded.
 
 ## Logistics
 
