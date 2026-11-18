@@ -8,7 +8,7 @@ Settlement Services lets caravans purchase the following services from eligible 
 - **Extended veterinary treatment**: Extended care for animals, including optional rehabilitation.
 - **Surgery**: Installs compatible prosthetics and bionics. The settlement or caravan must provide the required medicine and implant.
 - **Veterinary surgery**: Installs compatible prosthetics and bionics on animals. Requires a settlement with animal-handling expertise.
-- **Prisoner bionic harvesting**: Remove one or more installed bionic or archotech replacement parts from a caravan prisoner. The fee starts at 150 silver plus 10% of the recovered parts' combined market value, before discounts. A fatal removal returns the corpse with the recovered parts.
+- **Organ and bionic harvesting**: Remove one or more clean, recoverable natural organs or installed bionic and archotech replacement parts from any living humanlike pawn in your caravan, including colonists and prisoners. The fee starts at 150 silver plus 10% of the recovered parts' combined market value, before discounts. Removing a vital part can kill the pawn; a fatal removal returns the corpse with the recovered parts.
 
 ## Education
 
@@ -19,6 +19,7 @@ Settlement Services lets caravans purchase the following services from eligible 
 
 ## Commerce
 
+- **Item stashing**: Leave eligible caravan inventory items at a settlement for 1–60 prepaid days at a time. The price includes a 12-silver handling fee for a new stash and a daily fee based on the stored goods' value, mass, and stack count. Perishables keep their condition while stored. Return with a caravan before the deadline to collect everything or buy more days; early collection gives no refund, and uncollected items are lost immediately at expiry. Available only in person.
 - **Local market**: Buy drinks, meat, produce, and other food from the settlement's stock. Goods are loaded into your caravan as soon as you pay. Requires a caravan at the settlement.
 - **Mercer**: A materials merchant selling wood, stone blocks, steel, cloth, and the leathers and furs the settlement has in stock. Goods are loaded into your caravan as soon as you pay. Requires a caravan at the settlement.
 - **Animal vendor**: Buy live animals from an animal center's own stock at 1.4 times market value; they join your caravan as soon as you pay. Stock restocks every ten days. Requires a caravan at the settlement and an animal center specialty.
