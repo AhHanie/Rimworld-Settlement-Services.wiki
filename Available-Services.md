@@ -19,7 +19,7 @@ Settlement Services lets caravans purchase the following services from eligible 
 
 ## Commerce
 
-- **Item stashing**: Leave eligible caravan inventory items at a settlement for 1–60 prepaid days at a time. The price includes a 12-silver handling fee for a new stash and a daily fee based on the stored goods' value, mass, and stack count. Perishables keep their condition while stored. Return with a caravan before the deadline to collect everything or buy more days; early collection gives no refund, and uncollected items are lost immediately at expiry. Available only in person.
+- **Item stashing**: Leave eligible caravan inventory items at a settlement for 1 to 60 prepaid days at a time. The price includes a 12-silver handling fee for a new stash and a daily fee based on the stored goods' value, mass, and stack count. Perishables keep their condition while stored. Return with a caravan before the deadline to collect everything or buy more days; early collection gives no refund, and uncollected items are lost immediately at expiry. Available only in person.
 - **Local market**: Buy drinks, meat, produce, and other food from the settlement's stock. Goods are loaded into your caravan as soon as you pay. Requires a caravan at the settlement.
 - **Mercer**: A materials merchant selling wood, stone blocks, steel, cloth, and the leathers and furs the settlement has in stock. Goods are loaded into your caravan as soon as you pay. Requires a caravan at the settlement.
 - **Animal vendor**: Buy live animals from an animal center's own stock at 1.4 times market value; they join your caravan as soon as you pay. Stock restocks every ten days. Requires a caravan at the settlement and an animal center specialty.
