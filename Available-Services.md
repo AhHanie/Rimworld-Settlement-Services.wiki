@@ -19,6 +19,7 @@ Settlement Services lets caravans purchase the following services from eligible 
 
 ## Commerce
 
+- **Offer royal tribute** lets visiting caravans exchange gold, prisoners, or both for honor at non-hostile Shattered Empire settlements without a trade permit. Choose which colonist receives the honor before opening the trade window. This service requires Royalty and RimWorld 1.7.
 - **Settlement land** lets a visiting caravan buy or rent a private plot for building, farming, or storage. Choose outdoor land or a bunker, with each side ranging from 10 to 100 cells. Rent is prepaid for 1 to 30 days at 1% of the plot's purchase price per day.
 - **Item stashing**: Leave eligible caravan inventory items at a settlement for 1 to 60 prepaid days at a time. The price includes a 12-silver handling fee for a new stash and a daily fee based on the stored goods' value, mass, and stack count. Perishables keep their condition while stored. Return with a caravan before the deadline to collect everything or buy more days; early collection gives no refund, and uncollected items are lost immediately at expiry. Available only in person.
 - **Local market**: Buy drinks, meat, produce, and other food from the settlement's stock. Goods are loaded into your caravan as soon as you pay. Requires a caravan at the settlement.
